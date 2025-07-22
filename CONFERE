@@ -1,0 +1,23 @@
+• libft.h  -> EM CONSTRUÇAO - CONFERIR TODO DIA
+• Makefile -> EM CONSTRUÇAO - CONFERIR TODO DIA
+• isalpha  -> ok
+• isdigit  -> ok
+• isalnum  -> ok (isalpha(c) || isdigit(c)
+• isascii  -> ok (ve toda tabela ascii)
+• isprint  -> ok
+• strlen   -> ok
+• memset   -> 42, A função memset() preenche os primeiros n bytes da área de memória apontada por s com o byte constante c.	
+• bzero    -> 42, A função bzero() apaga os dados nos n bytes da memória, começando no local apontado por s, escrevendo zeros (bytes contendo '\0') nessa área.
+• memcpy   -> 42, A função memcpy() copia n bytes da área de memória src para a área de memória dest. As áreas de memória não devem se sobrepor. Use memmove(3) se as áreas de memória se sobrepuserem.
+• memmove  -> 42, não sei, ver o que é
+• strlcpy  -> 42, não sei, ver o que é
+• strlcat  -> 42, não sei, ver o que é
+• toupper  -> ok
+• tolower  -> ok
+• strchr   -> 42, não sei, ver o que é
+• strrchr  -> 42, não sei, ver o que é
+• strncmp  -> feito, falta chamar libft.h
+• memchr   -> 42, não sei, ver o que é
+• memcmp   -> 42, não sei, ver o que é
+• strnstr  -> 42, não sei, ver o que é
+• atoi     -> 42, falta fazer

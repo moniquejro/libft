@@ -3,16 +3,16 @@
 /*                                                        :::      ::::::::   */
 /*   ft_isprint.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mribeiro <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mribeiro <mribeiro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/18 18:18:21 by mribeiro          #+#    #+#             */
-/*   Updated: 2025/07/18 18:18:23 by mribeiro         ###   ########.fr       */
+/*   Updated: 2025/07/23 08:55:51 by mribeiro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-int ft_isprint(int c)
+int	ft_isprint(int c)
 {
-    return (c >= 32 && c <= 126);
+	return (c >= 32 && c <= 126);
 }

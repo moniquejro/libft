@@ -12,10 +12,10 @@
 
 #include "libft.h"
 
-int    ft_toupper(int c);
-int    ft_tolower(int c);
+int	ft_toupper(int c);
+int	ft_tolower(int c);
 
-int ft_isalpha(int c)
+int	ft_isalpha(int c)
 {
-    return ((ft_toupper) || (ft_tolower));
+	return ((ft_toupper(c)) || (ft_tolower(c)));
 }

@@ -1,9 +1,8 @@
-$(all):
-	-Wall -Wextra -Werror 
-
+all: $(NAME	)
+	gcc -Wall -Wextra -Werror 
 
 $(clean):
-	rm *.
+	rm 
 $(fclean):
 
 $(re):

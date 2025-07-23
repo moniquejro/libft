@@ -12,7 +12,13 @@
 
 #include "libft.h"
 
-void    bzero(void *s, size_t n)
+void	bzero(void *s, size_t n)
 {
-    
+	char	*str;
+
+	str = (char *)s;
+	while (str[n - 1])
+	{
+		str[n] = 0;
+	}
 }

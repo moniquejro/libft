@@ -6,13 +6,13 @@
 /*   By: mribeiro <mribeiro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/19 15:48:56 by mribeiro          #+#    #+#             */
-/*   Updated: 2025/07/24 08:06:25 by mribeiro         ###   ########.fr       */
+/*   Updated: 2025/07/24 08:47:45 by mribeiro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	*memcpy(void *dest, const void *src, size_t n)
+void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
 	unsigned char		*dest_str;
 	const unsigned char	*src_str;

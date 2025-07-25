@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_tolower.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mribeiro <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mribeiro <mribeiro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/19 15:51:02 by mribeiro          #+#    #+#             */
-/*   Updated: 2025/07/19 15:51:04 by mribeiro         ###   ########.fr       */
+/*   Updated: 2025/07/24 13:19:07 by mribeiro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,12 +15,6 @@
 int	ft_tolower(int c)
 {
 	if (c >= 65 && c <= 90)
-	{
-		c += 32;
-		return (c);
-	}
-	else
-	{
-		return (c);
-	}
+		return (c += 32);
+	return (c);
 }

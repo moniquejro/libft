@@ -6,19 +6,19 @@
 /*   By: mribeiro <mribeiro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/19 15:49:06 by mribeiro          #+#    #+#             */
-/*   Updated: 2025/07/24 08:47:52 by mribeiro         ###   ########.fr       */
+/*   Updated: 2025/07/24 13:07:13 by mribeiro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+void	*ft_memcpy(void *dest, const void *src, size_t n);
+
 void	*ft_memmove(void *dest, const void *src, size_t n)
 {
 	char	*dest_str;
 	char	*src_str;
-	size_t	i;
 
-	i = 0;
 	dest_str = (char *)dest;
 	src_str = (char *)src;
 	if (dest == src)

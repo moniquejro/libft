@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_toupper.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mribeiro <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mribeiro <mribeiro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/19 15:51:27 by mribeiro          #+#    #+#             */
-/*   Updated: 2025/07/19 15:51:29 by mribeiro         ###   ########.fr       */
+/*   Updated: 2025/07/24 13:52:46 by mribeiro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,12 +15,6 @@
 int	ft_toupper(int c)
 {
 	if (c >= 97 && c <= 122)
-	{
-		c -= 32;
-		return (c);
-	}
-	else
-	{
-		return (c);
-	}
+		return (c -= 32);
+	return (c);
 }

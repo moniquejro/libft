@@ -6,7 +6,7 @@
 /*   By: mribeiro <mribeiro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/18 18:48:20 by mribeiro          #+#    #+#             */
-/*   Updated: 2025/07/24 08:23:53 by mribeiro         ###   ########.fr       */
+/*   Updated: 2025/07/24 13:01:48 by mribeiro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,12 +18,8 @@ int	ft_strncmp(const char *s1, const char *s2, size_t n)
 
 	i = 0;
 	while (s1[i] && s2[i] && s1[i] == s2[i] && i < n)
-	{
 		i++;
-	}
 	if (i == n)
-	{
 		return (0);
-	}
 	return ((unsigned char)s1[i] - (unsigned char)s2[i]);
 }

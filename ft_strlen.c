@@ -3,15 +3,14 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strlen.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: mribeiro <marvin@42.fr>                    +#+  +:+       +#+        */
+/*   By: mribeiro <mribeiro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/18 18:23:06 by mribeiro          #+#    #+#             */
-/*   Updated: 2025/07/18 18:23:08 by mribeiro         ###   ########.fr       */
+/*   Updated: 2025/07/28 16:02:55 by mribeiro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdio.h>
 
 size_t	ft_strlen(const char *s)
 {

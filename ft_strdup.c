@@ -6,7 +6,7 @@
 /*   By: mribeiro <mribeiro@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/07/26 17:29:32 by mribeiro          #+#    #+#             */
-/*   Updated: 2025/07/28 12:49:42 by mribeiro         ###   ########.fr       */
+/*   Updated: 2025/07/29 08:40:56 by mribeiro         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,7 +19,9 @@ char	*ft_strdup(const char *s)
 
 	c = (char *)ft_calloc(ft_strlen(s) + 1, sizeof(char));
 	if (!c)
+	{
 		return (NULL);
+	}
 	str = c;
 	while (*s)
 	{
